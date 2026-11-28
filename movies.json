@@ -19940,5 +19940,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1032,
+    "nombre": "Morbius",
+    "generos": [
+      "Acción",
+      "Ciencia Ficción",
+      "Fantasía"
+    ],
+    "descripcion": "Gravemente enfermo con un trastorno sanguíneo poco común y decidido a salvar a otros que sufren de ese mismo destino, el Dr. Morbius hace una arriesgada apuesta. Si bien al principio, parece ser un éxito radical, una oscuridad dentro de él se desata. ¿El bien prevalecerá sobre el mal o Morbius sucumbirá a sus misteriosos nuevos impulsos?",
+    "año": 2022,
+    "duracion": "",
+    "rating": 5.9,
+    "rating_updated": "2026-11-28T16:54:10.123Z",
+    "tmdb_id": 526896,
+    "portada": "https://image.tmdb.org/t/p/original/4jcJHqIVsb4MFdYrDajXeEVlDvH.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/jzWT0zd8U77fqWg5WgUfYaMzSFz.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/w/Q/a/5/wQa5o.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
