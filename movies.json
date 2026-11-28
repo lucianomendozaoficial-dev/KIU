@@ -19968,5 +19968,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1033,
+    "nombre": "Otra bala más",
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "descripcion": "Un miembro de la Marina de EE. UU. se abre camino en un aeropuerto bajo ataque para proteger al único hombre que podría detener una explosión catastrófica.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.6,
+    "rating_updated": "2026-11-28T16:57:03.134Z",
+    "tmdb_id": 1214314,
+    "portada": "https://image.tmdb.org/t/p/original/pJ8mTt2L9PtpEniMJ9dzpQ9avLK.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/ay0PJQZizDXk0pzhoGX4v7K9h7A.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/S/k/9/P/Sk9Pp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
