@@ -20339,5 +20339,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1047,
+    "nombre": "Descendientes: el ascenso de Red",
+    "generos": [
+      "Fantasía",
+      "Aventura",
+      "Familia",
+      "Comedia"
+    ],
+    "descripcion": "Cuando la Reina de Corazones lidera un golpe de estado contra Auradon, su revoltosa hija Red y Chloe, la hija perfeccionista de Cenicienta, se unen y viajan al pasado para tratar de evitar que ocurra el evento traumático que impulsó a la madre de Red a transitar el camino de la maldad.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-11-28T17:32:17.539Z",
+    "tmdb_id": 974262,
+    "portada": "https://image.tmdb.org/t/p/original/57XarHzHxeDouUyjAb6BpVxIkC0.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/dn3gbDpXPSwC6saMJOHkCiFA9jn.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/T/t/M/S/TtMSs.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
