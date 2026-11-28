@@ -20259,5 +20259,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1044,
+    "nombre": "Solo una noche de juegos",
+    "generos": [
+      "Comedia",
+      "Suspenso",
+      "Romance"
+    ],
+    "descripcion": "Pia invita a Jan, su nuevo novio, a la tradicional noche de juegos, pero la llegada inesperada de su ex lleva la competencia al límite.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.7,
+    "rating_updated": "2026-11-28T17:24:55.186Z",
+    "tmdb_id": 1172648,
+    "portada": "https://image.tmdb.org/t/p/original/d6mQAufyjfqGhRcvqTKAmUV6QRo.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/5tKwTSXMqvVHPgUl4GyWe2BinOD.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/u/-/F/S/u-FSs.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
