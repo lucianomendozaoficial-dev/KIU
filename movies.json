@@ -20287,5 +20287,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1045,
+    "nombre": "Zathura: Una aventura fuera de este mundo",
+    "generos": [
+      "Ciencia Ficción",
+      "Aventura",
+      "Familia"
+    ],
+    "descripcion": "Walter y Danny son dos hermanos de 6 y 10 años que con frecuencia andan envueltos en riñas fraternales. Un día, tras la marcha de su padre al trabajo, se quedan al cuidado de su hermana mayor. En medio de una de sus múltiples peleas los chicos descubren en el sótano de su casa un juego de mesa llamado Zathura. Desde la primera jugada se dan cuenta de que no es un juego de mesa normal: la ficha de la nave espacial se mueve sola y lanza mensajes que se cumplen. Zathura los transportará entonces, en el más estricto de los sentidos, a una enorme aventura en el espacio, donde se verán obligados a trabajar juntos si quieren volver a casa antes de que acabe la partida.",
+    "año": 2005,
+    "duracion": "",
+    "rating": 6.5,
+    "rating_updated": "2026-11-28T17:28:50.248Z",
+    "tmdb_id": 6795,
+    "portada": "https://image.tmdb.org/t/p/original/4JDlc9KOfr2OpNJf97VzBdokKb0.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/s9Bn7Mx4U9cWOR1WdFZjU1DTAkh.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/g/y/O/D/gyODp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
