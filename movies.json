@@ -20021,5 +20021,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1035,
+    "nombre": "De las cenizas",
+    "generos": [
+      "Suspenso",
+      "Drama"
+    ],
+    "descripcion": "En una estricta escuela para señoritas, un misterioso incendio se sale de control. Pronto las sospechas se encienden y las acusaciones vuelan como chispas.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.6,
+    "rating_updated": "2026-11-28T17:01:32.939Z",
+    "tmdb_id": 1221388,
+    "portada": "https://image.tmdb.org/t/p/original/c4oQVvJ9DWK4KakT4Z1JZF7v9C9.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/uacWG9bF6xMBKW0qNBTMLC8GBif.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/o/y/f/P/oyfPp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
