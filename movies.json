@@ -20421,5 +20421,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1050,
+    "nombre": "Fentasy",
+    "generos": [
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.5,
+    "rating_updated": "2026-11-28T17:37:03.182Z",
+    "tmdb_id": 1237772,
+    "portada": "https://image.tmdb.org/t/p/original/A1iIyDIVQqI0suDNRg9muGJi9rQ.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/hQwkl15FCKWvtoa6aAjjFTbaJVH.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/8/E/Y/I/8EYIs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
