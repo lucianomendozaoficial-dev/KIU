@@ -20448,5 +20448,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1051,
+    "nombre": "Oz:  El Poderoso",
+    "generos": [
+      "Fantasía",
+      "Aventura",
+      "Familia"
+    ],
+    "descripcion": "La fantástica aventura de Disney, Oz: El Poderoso, sigue a Oscar Diggs (James Franco), un mago de poca monta con una ética dudosa. Cuando Diggs es llevado a la brillante Tierra de Oz, él cree haberse ganado la lotería, hasta que conoce a tres brujas que no están convencidas de que él sea el gran mago que todos esperan.",
+    "año": 2013,
+    "duracion": "",
+    "rating": 5.9,
+    "rating_updated": "2026-11-28T17:38:17.447Z",
+    "tmdb_id": 68728,
+    "portada": "https://image.tmdb.org/t/p/original/mKNZnjve8wPXGmzL4QdLXDMDnDY.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/f5bwgNLwNop0GfYg90FO3jmTzZG.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/v/2/U/V/v2UVs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
