@@ -19993,5 +19993,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1034,
+    "nombre": "Juego de roles",
+    "generos": [
+      "Acción",
+      "Comedia",
+      "Romance"
+    ],
+    "descripcion": "La historia gira en torno a una pareja casada (Cuoco y Oyelowo) cuyas vidas se ponen del revés cuando salen a la luz ciertos secretos del pasado.",
+    "año": 2023,
+    "duracion": "",
+    "rating": 6,
+    "rating_updated": "2026-11-28T16:58:59.561Z",
+    "tmdb_id": 848187,
+    "portada": "https://image.tmdb.org/t/p/original/y7hqvT7dW0eGfcJpbBQ0s90j7fx.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/a6brwNObG0sFNtZVOstOXpTkpMu.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/d/L/5/P/dL5Pp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
