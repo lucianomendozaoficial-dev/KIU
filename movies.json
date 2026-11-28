@@ -20686,5 +20686,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1060,
+    "nombre": "Vacaciones de verano",
+    "generos": [
+      "Comedia",
+      "Familia"
+    ],
+    "descripcion": "Al quedar desempleados, dos amigos aceptan trabajar en un hotel de lujo como animadores de niños y llevan a sus hijos a escondidas para que disfruten unas vacaciones diferentes.",
+    "año": 2023,
+    "duracion": "",
+    "rating": 5.7,
+    "rating_updated": "2026-11-28T17:54:01.817Z",
+    "tmdb_id": 1061634,
+    "portada": "https://image.tmdb.org/t/p/original/14SsotUuzTYKmPRxvIoFgHzwegf.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6n4xts1tPMp9B6jcEuJQmVUsxPH.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/f/i/t/Y/fitYs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
