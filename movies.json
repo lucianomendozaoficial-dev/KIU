@@ -20182,5 +20182,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1041,
+    "nombre": "Prisionero del terror",
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "descripcion": "Nina y su pequeña hija Isabella escapan de Bielorrusia buscando mejor suerte en Estados Unidos, si bien mientras carecen de documentación una organización les procura asilo en casa de Luther, un excéntrico anciano que vive solo en los aislados bosques de Nueva Inglaterra y que poco a poco irá mostrando extrañas costumbres.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.3,
+    "rating_updated": "2026-11-28T17:16:25.454Z",
+    "tmdb_id": 1264966,
+    "portada": "https://image.tmdb.org/t/p/original/qmsElyhBsQus7rP2aAa7F2HgRRy.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/mo1MwTW7P9byv4O4w4he3DngyxW.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/S/x/U/F/SxUFs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
