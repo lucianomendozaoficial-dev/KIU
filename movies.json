@@ -20313,5 +20313,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1046,
+    "nombre": "Los Juegos del Hambre: Amanecer en la cosecha",
+    "generos": [
+      "Ciencia Ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "descripcion": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya cobertura transformará para siempre la forma en que Panem vive los Juegos.",
+    "año": 2026,
+    "duracion": "",
+    "rating": 7.7,
+    "rating_updated": "2026-11-28T17:30:14.400Z",
+    "tmdb_id": 1300968,
+    "portada": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/f1/s8/2/w/P/2/g/wP2gB.baa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=761058304-761148841",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
