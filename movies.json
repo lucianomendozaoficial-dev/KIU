@@ -20605,5 +20605,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1057,
+    "nombre": "Digimon Adventure 02: El Comienzo",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "En 2012, entre los eventos de Digimon Adventure tri. y Digimon Adventure: Last Evolution Kizuna, los DigiDestined de la edad adulta temprana (Daisuke, Miyako, Iori, Takeru Takashi, Hikari y Ken) deben reconciliar sus nuevas responsabilidades con sus socios Digimon. Pero Rui Owada, un joven misterioso, parece afirmar ser el primer humano en asociarse con un Digimon-Ukkomon. ¿Podría Rui realmente haber sido el primer DigiDestined?",
+    "año": 2023,
+    "duracion": "",
+    "rating": 7,
+    "rating_updated": "2026-11-28T17:45:38.712Z",
+    "tmdb_id": 872976,
+    "portada": "https://image.tmdb.org/t/p/original/7YQpI8SxWJkIyDkhieEihnrJ7CV.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/stgwLe5ixbMzirxWpnxhJyGBHUg.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/9/I/-/X/9I-Xs.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
