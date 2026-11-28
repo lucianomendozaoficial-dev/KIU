@@ -20579,5 +20579,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1056,
+    "nombre": "Midas",
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.3,
+    "rating_updated": "2026-11-28T17:43:53.737Z",
+    "tmdb_id": 1288913,
+    "portada": "https://image.tmdb.org/t/p/original/4OpIy4NafxHgGRRe5UVZCa2l7gY.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/l1ddJYiqtPntEOShXq1Eh1UUplG.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/e/4/3/U/e43Us.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
