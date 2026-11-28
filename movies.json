@@ -20502,5 +20502,29 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1053,
+    "nombre": "Art Thief",
+    "generos": [
+      "Crimen"
+    ],
+    "descripcion": "",
+    "año": 2023,
+    "duracion": "",
+    "rating": 6,
+    "rating_updated": "2026-11-28T17:40:21.351Z",
+    "tmdb_id": 1229424,
+    "portada": "https://image.tmdb.org/t/p/original/nMtvFGwpyfSguFob8bXzc8vGRAI.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/iDNRNcO8qAjHXnzKGdF9HxSfmAT.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/I/B/g/T/IBgTs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
