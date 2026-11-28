@@ -20232,5 +20232,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1043,
+    "nombre": "Pinceladas de amor",
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "descripcion": "Akito, que tiene 17 años y solo uno más de vida, le da un nuevo sentido a las cosas llevando alegría a una chica enferma a la que le quedan solo seis meses.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 8.4,
+    "rating_updated": "2026-11-28T17:23:38.173Z",
+    "tmdb_id": 1291559,
+    "portada": "https://image.tmdb.org/t/p/original/ciuW95pdPaiReudofHwyv6qYi12.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6tTC2ooNo2KMgjosWCPfTOSOevE.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/-/l/I/Q/-lIQs.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
