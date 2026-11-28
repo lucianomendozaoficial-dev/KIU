@@ -20632,5 +20632,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1058,
+    "nombre": "Tetris",
+    "generos": [
+      "Suspenso",
+      "Historia",
+      "Drama"
+    ],
+    "descripcion": "Basada en la historia real del comercial de videojuegos estadounidense Henk Rogers y su descubrimiento del Tetris en 1988. Cuando se dispone a hacer que el juego sea disponible en el mundo, se mete en una peligrosa red de mentiras y corrupción que hay detrás de la Cortina de Hierro.",
+    "año": 2023,
+    "duracion": "",
+    "rating": 7.8,
+    "rating_updated": "2026-11-28T17:47:33.260Z",
+    "tmdb_id": 726759,
+    "portada": "https://image.tmdb.org/t/p/original/qWZTrcZOIhWI4AkpferJFR5n5Ob.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/4avmIRBBOs9b4DKoenf8SWWJJP7.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/W/y/3/A/Wy3Ap.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Apple"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
