@@ -20393,5 +20393,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1049,
+    "nombre": "El campeón",
+    "generos": [
+      "Drama",
+      "Familia",
+      "Comedia"
+    ],
+    "descripcion": "Tras cometer una agresión, una impulsiva estrella de fútbol termina en la banca y le asignan un nuevo tutor: un académico solitario que le enseñará a enfrentar sus miedos.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.6,
+    "rating_updated": "2026-11-28T17:35:54.094Z",
+    "tmdb_id": 1062323,
+    "portada": "https://image.tmdb.org/t/p/original/pw38upiqFVNUzSLw4AHQZz0J0AC.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/sRuoaYjWLLngZo2XYKPwyL9SYxY.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/S/z/9/S/Sz9Ss.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
