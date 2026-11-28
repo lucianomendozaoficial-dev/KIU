@@ -20526,5 +20526,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1054,
+    "nombre": "Boléro",
+    "generos": [
+      "Música",
+      "Historia",
+      "Drama"
+    ],
+    "descripcion": "",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.2,
+    "rating_updated": "2026-11-28T17:41:20.070Z",
+    "tmdb_id": 1004348,
+    "portada": "https://image.tmdb.org/t/p/original/8H8kS9Q7unESbSrwCdTDgXVWRq7.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/i068XM0ozhRGUw4mCZRezvzKbK0.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/n/D/f/T/nDfTs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
