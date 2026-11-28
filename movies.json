@@ -20207,5 +20207,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1042,
+    "nombre": "The Painter",
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "descripcion": "Un ex agente de la CIA regresa a un mundo peligroso cuando reaparece una misteriosa mujer de su pasado. Ahora expuesto y atacado por un asesino implacable y un programa de operaciones encubiertas deshonesto, debe confiar en habilidades que creía haber dejado atrás.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6,
+    "rating_updated": "2026-11-28T17:20:52.771Z",
+    "tmdb_id": 1211957,
+    "portada": "https://image.tmdb.org/t/p/original/UZ0ydgbXtnrq8xZCI5lHVXVcH9.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/kd9lU6UlgxWbSZJMUvDh6Xqr0iD.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/1/y/Z/N/1yZNp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
