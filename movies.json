@@ -20102,5 +20102,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1038,
+    "nombre": "La Liga De La Justicia: Crisis En Las Tierras Infinitas Parte 1",
+    "generos": [
+      "Animación",
+      "Ciencia Ficción",
+      "Acción"
+    ],
+    "descripcion": "El Antimonitor (la contrapartida malvada del Monitor) es liberado en el Multiverso DC y comienza a destruir las diferentes Tierras que lo componen. El Monitor intenta reclutar héroes de todo el Multiverso, pero es asesinado. Adaptación animada de La Liga de la Justicia: Crisis en Tierras Infinitas.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 7.2,
+    "rating_updated": "2026-11-28T17:12:21.788Z",
+    "tmdb_id": 1155089,
+    "portada": "https://image.tmdb.org/t/p/original/kr36D6FiF8mNrsPz4fL6OUAvrrJ.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/rVJfabCz1ViynQCEz54MRqdZig1.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/Q/X/I/O/QXIOp.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
