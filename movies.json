@@ -20048,5 +20048,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1036,
+    "nombre": "Cazadores en tierra inhóspita",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Suspenso"
+    ],
+    "descripcion": "Cuando Seúl se vuelve un lugar yermo y sin ley tras un terremoto, un cazador entra en acción para rescatar a una adolescente que fue secuestrada por un médico trastornado.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-11-28T17:04:41.283Z",
+    "tmdb_id": 933131,
+    "portada": "https://image.tmdb.org/t/p/original/jPGbcbMlzGUECukPhkEMVt1Kvs5.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/qLQiQXe8tHk8mokDH0LoKudPDH3.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/1/4/0/O/140Op.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
