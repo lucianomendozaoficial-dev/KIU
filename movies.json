@@ -19905,7 +19905,7 @@
     "tipo": "pelicula",
     "idioma": "Latino",
     "edad": "+18",
-    "calidad": "calidad",
+    "calidad": "interrupcion",
     "especiales": [
       "Prime Video"
     ],
