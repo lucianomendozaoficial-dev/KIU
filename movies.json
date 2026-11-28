@@ -20660,5 +20660,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1059,
+    "nombre": "Entre Navajas y Secretos",
+    "generos": [
+      "Comedia",
+      "Crimen",
+      "Misterio"
+    ],
+    "descripcion": "Cuando el renombrado novelista de misterio Harlan Thrombey es encontrado muerto en su mansión justo después de su 85 cumpleaños, el inquisitivo y cortés detective Benoit Blanc es misteriosamente reclutado para investigar. Se moverá entre una red de pistas falsas y mentiras interesadas para tratar de descubrir la verdad tras la muerte del escritor.",
+    "año": 2019,
+    "duracion": "",
+    "rating": 7.8,
+    "rating_updated": "2026-11-28T17:52:51.334Z",
+    "tmdb_id": 546554,
+    "portada": "https://image.tmdb.org/t/p/original/omPRLe495hZSsKdI3LjYsK7HcYn.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/z/Y/O/V/zYOVs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
