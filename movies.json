@@ -20476,5 +20476,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1052,
+    "nombre": "Faro",
+    "generos": [
+      "Terror",
+      "Suspenso",
+      "Drama"
+    ],
+    "descripcion": "",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6,
+    "rating_updated": "2026-11-28T17:39:15.376Z",
+    "tmdb_id": 1172604,
+    "portada": "https://image.tmdb.org/t/p/original/29QMWjc65fgsDj8W2Z9X0nmiF65.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/q76O87V8PEdcmkGzAIHEciXG9nT.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/B/x/f/T/BxfTs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
