@@ -20128,5 +20128,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1039,
+    "nombre": "X",
+    "generos": [
+      "Terror"
+    ],
+    "descripcion": "En 1979, un grupo de jóvenes cineastas se propusieron hacer una película para adultos en la zona rural de Texas, pero cuando sus anfitriones solitarios y ancianos los atrapan en el acto, el elenco pronto se encuentra en una lucha desesperada por sus vidas.",
+    "año": 2022,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-11-28T17:13:38.878Z",
+    "tmdb_id": 760104,
+    "portada": "https://image.tmdb.org/t/p/original/4pCSBPHUPia93rppHF3UX4cLQ9M.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/T/r/J/O/TrJOs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+18",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
