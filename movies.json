@@ -19886,5 +19886,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-24"
+  },
+  {
+    "id": 1030,
+    "nombre": "MaXXXine",
+    "generos": [
+      "Terror"
+    ],
+    "descripcion": "En los años 80 en Hollywood, la estrella de cine para adultos y aspirante a actriz Maxine Minx finalmente obtiene su gran oportunidad. Pero cuando un misterioso asesino acecha a las estrellas de Hollywood, un rastro de sangre amenaza con revelar su siniestro pasado.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.2,
+    "rating_updated": "2026-11-28T16:29:48.357Z",
+    "tmdb_id": 1023922,
+    "portada": "https://image.tmdb.org/t/p/original/mu1YNlNz6Zx005A1IAE2JNHtAbB.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/viKEEaaCaZ0hZ2nGuvIEozlLooL.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/f/S/b/P/fSbPs.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+18",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
