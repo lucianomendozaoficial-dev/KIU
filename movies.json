@@ -20552,5 +20552,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1055,
+    "nombre": "La otra cara de la Luna",
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "descripcion": "Kelly Jones causa estragos en la tarea del director de lanzamientos Cole Davis. Cuando la Casa Blanca considera que la misión es demasiado importante para fracasar, Jones recibe la orden de organizar un falso alunizaje como refuerzo.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-11-28T17:42:51.470Z",
+    "tmdb_id": 956842,
+    "portada": "https://image.tmdb.org/t/p/original/a4ExqpqbUypBg4dHlF77wda3dxh.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/4ItXEyVPj6wb9AdhsltcqYE6f5f.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/T/f/i/T/TfiTs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Apple"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-11-28"
   }
 ]
