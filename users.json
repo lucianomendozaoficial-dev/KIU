@@ -7,11 +7,11 @@
     "contacto": "",
     "nombreCompleto": "Luciano Mendoza",
     "fechaExpiracion": "2026-12-13 23:10",
+    "fechaAlta": "",
     "plan": "premium",
     "debePagar": "$3.000",
     "descripcion": "",
     "renueva": false,
-    "fechaAlta": "",
     "permisos": {
       "peliculas": true,
       "series": true,
