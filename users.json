@@ -7,11 +7,11 @@
     "contacto": "",
     "nombreCompleto": "Luciano Mendoza",
     "fechaExpiracion": "2026-12-13 23:10",
-    "fechaAlta": "",
     "plan": "premium",
     "debePagar": "$3.000",
     "descripcion": "",
     "renueva": false,
+    "fechaAlta": "",
     "permisos": {
       "peliculas": true,
       "series": true,
@@ -48,19 +48,11 @@
         "estado": "ocupado"
       },
       {
-        "dispositivo": "dev-mvn73r5w-cwcbs5tw",
-        "nombre": "iPhone · Safari (s5tw)",
-        "desde": 1792894517060,
-        "token": "kmvn73rmwiwcy3568",
-        "n": 4,
-        "estado": "ocupado"
-      },
-      {
         "dispositivo": "dev-mvobiiyw-fjdxk3t3",
         "nombre": "Android · Chrome (k3t3)",
         "desde": 1792962482614,
         "token": "kmvobkifri3l2xy6u",
-        "n": 5,
+        "n": 4,
         "estado": "ocupado"
       },
       {
@@ -68,8 +60,12 @@
         "nombre": "Android · Chrome (1u3e)",
         "desde": 1795016637913,
         "token": "kmwmak7bwytosju0k",
-        "n": 6,
+        "n": 5,
         "estado": "ocupado"
+      },
+      {
+        "n": 6,
+        "estado": "vacio"
       }
     ]
   },
