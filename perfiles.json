@@ -1,7 +1,7 @@
 {
   "_nota": "Perfiles, configuración y Mi Lista por usuario. Generado por KIU Play.",
   "version": 1,
-  "actualizado": "2026-11-19T17:32:19.951Z",
+  "actualizado": "2026-11-29T18:34:16.905Z",
   "usuarios": {
     "luciano@kiu.com": {
       "perfiles": [
@@ -78,6 +78,21 @@
             "tipo": "serie"
           }
         ],
+        "_noprofile": []
+      }
+    },
+    "kiu qa": {
+      "perfiles": [
+        {
+          "id": "qa-perfil-1",
+          "name": "KIU QA",
+          "avatar": "PERFILES/1.png",
+          "createdAt": 1795977256904,
+          "updatedAt": 1795977256904
+        }
+      ],
+      "miLista": {
+        "qa-perfil-1": [],
         "_noprofile": []
       }
     }
