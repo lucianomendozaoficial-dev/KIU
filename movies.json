@@ -20713,5 +20713,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-11-28"
+  },
+  {
+    "id": 1061,
+    "nombre": "Asistente virtual",
+    "generos": [
+      "Suspenso",
+      "Misterio",
+      "Terror"
+    ],
+    "descripcion": "Un grupo de antiguos compañeros de clase alquila una casa de campo para relajarse como en los viejos tiempos. El moderno chalet cuenta con todo lo necesario para unas vacaciones cómodas y divertidas, incluido el altavoz inteligente «Alyona». «Alyona» sabe cómo entretener a sus huéspedes y posee numerosas «habilidades»: puede resolver acertijos, gestionar la casa y, además, conoce todos los «trapos sucios» que los amigos ocultan. El dispositivo invita al grupo a jugar a «Encuentra al asesino» y a descubrir las circunstancias de la muerte de su mejor amigo, fallecido hace menos de un año en extrañas circunstancias.",
+    "año": 2025,
+    "duracion": "",
+    "rating": 7.3,
+    "rating_updated": "2026-12-01T13:55:36.249Z",
+    "tmdb_id": 1470424,
+    "portada": "https://image.tmdb.org/t/p/original/lniBd0rTtCMi0g4rQL9liHoBGq3.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1W58j6ZOt1saJU4LsNOqpDdhVBW.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fww1/22/s8/2/4/A/z/h/4AzhB.haa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=3191028736-3191092141",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+18",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-01"
   }
 ]
