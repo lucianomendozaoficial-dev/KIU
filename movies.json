@@ -20765,5 +20765,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-08"
+  },
+  {
+    "id": 1063,
+    "nombre": "A Dos Metros de Ti",
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "descripcion": "Will y Stella son dos adolescentes que padecen fibrosis quística y están ingresados en el hospital para tratarse. Aunque ambos tratan de refugiarse en su propio mundo, de forma inevitable acaban enamorándose. La pareja deberá luchar para mantener viva su relación, con una única regla: separarse con una distancia de alrededor de dos metros para evitar que ambos se puedan contagiar. Sin embargo, la vida de ambos estará en peligro.",
+    "año": 2019,
+    "duracion": "",
+    "rating": 8.2,
+    "rating_updated": "2026-12-09T21:56:47.976Z",
+    "tmdb_id": 527641,
+    "portada": "https://image.tmdb.org/t/p/original/4F5LggLzv2VIa0MJT2ETN8bWtr2.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/cYdHaKx6Ihj1BIvbxpCxIGXfZ02.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/u/m/x/b/umxbu.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-09"
   }
 ]
