@@ -20739,5 +20739,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-01"
+  },
+  {
+    "id": 1062,
+    "nombre": "Red Social",
+    "generos": [
+      "Drama"
+    ],
+    "descripcion": "Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark es el multimillonario más joven de la historia... pero también su éxito conduce a complicaciones tanto personales como legales.",
+    "año": 2010,
+    "duracion": "",
+    "rating": 7.4,
+    "rating_updated": "2026-12-09T00:29:19.741Z",
+    "tmdb_id": 37799,
+    "portada": "https://image.tmdb.org/t/p/original/tnkqSGo8jV2JE8SwTwWmp91bag4.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+    "embed": "https://1a-1791.com/video/fww1/b0/s8/2/I/8/G/v/I8Gvy.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Hbo"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-08"
   }
 ]
