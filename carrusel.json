@@ -369,6 +369,30 @@
         {
           "id": 5,
           "tipo": "serie"
+        },
+        {
+          "id": 568,
+          "tipo": "pelicula"
+        },
+        {
+          "id": 632,
+          "tipo": "pelicula"
+        },
+        {
+          "id": 733,
+          "tipo": "pelicula"
+        },
+        {
+          "id": 1029,
+          "tipo": "pelicula"
+        },
+        {
+          "id": 1055,
+          "tipo": "pelicula"
+        },
+        {
+          "id": 1058,
+          "tipo": "pelicula"
         }
       ]
     },
