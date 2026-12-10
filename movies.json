@@ -21421,5 +21421,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1087,
+    "nombre": "¡Vaya Navidad!",
+    "generos": [
+      "Comedia"
+    ],
+    "descripcion": "Claire Clauster mantiene unida a su caótica, pero adorable familia durante las fiestas. Este año ha planeado un paseo familiar especial, pero ellos cometen un error crítico y la abandonan en casa. Sintiéndose harta y poco valorada, emprende una aventura espontánea. Mientras su familia intenta encontrarla, Claire descubre la inesperada magia de una Navidad que no salió como estaba planeada.",
+    "año": 2025,
+    "duracion": "",
+    "rating": 5.7,
+    "rating_updated": "2026-12-10T17:05:26.365Z",
+    "tmdb_id": 1261825,
+    "portada": "https://image.tmdb.org/t/p/original/uNmyZChmLKqxROmbsylj5sbzGUR.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/haAekI7zBtffqILr90DkviTe9fk.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fww1/c1/s8/2/U/p/0/l/Up0lB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1730035712-1730101376",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
