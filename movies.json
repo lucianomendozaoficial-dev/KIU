@@ -21013,5 +21013,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1072,
+    "nombre": "El señor de los anillos: El retorno del rey",
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "descripcion": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+    "año": 2003,
+    "duracion": "",
+    "rating": 8.5,
+    "rating_updated": "2026-12-10T16:40:37.225Z",
+    "tmdb_id": 122,
+    "portada": "https://image.tmdb.org/t/p/original/gxdyleMfqmwyLVB2dy7JVl93DC9.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/d1/s8/2/B/a/j/B/BajBw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
