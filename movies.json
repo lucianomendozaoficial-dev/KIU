@@ -21178,5 +21178,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1078,
+    "nombre": "Romper el círculo",
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "descripcion": "Una mujer atraviesa las tumultuosas etapas de una relación abusiva. Tras mudarse a la ciudad de Boston después de la universidad, decide iniciar su propio negocio como florista y se enamora de un joven neurocirujano.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.9,
+    "rating_updated": "2026-12-10T16:50:07.198Z",
+    "tmdb_id": 1079091,
+    "portada": "https://image.tmdb.org/t/p/original/e0S9UXyuHE1JAoHZmyqRJISpyoS.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8yPSYhooj8nyBbmV3GVdLDwuE7e.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/T/a/R/3/TaR3t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
