@@ -21502,5 +21502,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1090,
+    "nombre": "31 Minutos: Calurosa Navidad",
+    "generos": [
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Música"
+    ],
+    "descripcion": "Titirilquén, el pueblo de 31 Minutos, vive una Navidad tan infernalmente calurosa… ¡que Santa Claus debe suspender su visita! Pero no todo está perdido: El conejo Bodoque se ofrece heroicamente a ir por los regalos al Polo Norte. Para esperarlo, sus amigos improvisan un espectáculo navideño desastroso pero lleno de esperanza. No sospechan que Bodoque será víctima de irresistibles tentaciones…",
+    "año": 2025,
+    "duracion": "",
+    "rating": 7.9,
+    "rating_updated": "2026-12-10T17:11:14.646Z",
+    "tmdb_id": 1237082,
+    "portada": "https://image.tmdb.org/t/p/original/bBB0lLFkNcVMP5l8do6KiIvwZyi.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3NNoi1GC26017b40g38QBQDZCe5.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/a7/s8/2/y/p/9/l/yp9lB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1461187072-1461242387",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
