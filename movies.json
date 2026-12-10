@@ -21560,5 +21560,29 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1092,
+    "nombre": "Una navidad en apuros",
+    "generos": [
+      "Comedia"
+    ],
+    "descripcion": "Boyd Mitchler y su familia tienen que pasar la Navidad con sus inadaptados familiares lejanos. Al darse cuenta que dejó todos los regalos para su hijo en casa sale con su padre a buscarlos en un intento de hacer un viaje perfecto de 8 horas antes de la salida del sol.",
+    "año": 2014,
+    "duracion": "",
+    "rating": 5.4,
+    "rating_updated": "2026-12-10T17:13:53.668Z",
+    "tmdb_id": 286532,
+    "portada": "https://image.tmdb.org/t/p/original/601faFwTvhmKzKQzRGdbqJc5uCv.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/39pBk3APJjE1AQuUNgk90d01F5m.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/dc/s8/2/I/t/9/l/It9lB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1308502016-1308551571",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
