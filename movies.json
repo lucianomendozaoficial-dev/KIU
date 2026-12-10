@@ -20929,5 +20929,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1069,
+    "nombre": "El Hobbit 3: La batalla de los Cinco Ejércitos",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "descripcion": "Después de haber recuperado el reino del Dragón Smaug en la montaña, la Compañía ha desencadenado, sin querer, una potencia maligna. Un Smaug enfurecido vuela hacia la Ciudad del Lago para acabar con cualquier resto de vida. Obsesionado con las enormes riquezas en su poder, el rey enano Thorin se vuelve codicioso, mientras Bilbo intenta hacerle entrar en razón haciendo algo desesperado y peligroso. Pero hay aún mayores peligros por delante. Sin la ayuda del mago Gandalf, su gran enemigo Sauron ha enviado legiones de orcos hacia la Montaña Solitaria en un ataque épico. Cuando la oscuridad se cierna sobre ellos, las razas de los Enanos, Elfos y Hombres deberán decidir si unirse o ser destruidos. Bilbo se encontrará así en la batalla épica de los Cinco Ejércitos, donde el futuro de la Tierra Media está en juego.",
+    "año": 2014,
+    "duracion": "",
+    "rating": 7.3,
+    "rating_updated": "2026-12-10T16:35:01.527Z",
+    "tmdb_id": 122917,
+    "portada": "https://image.tmdb.org/t/p/original/fI5GgCr3zjlNoTfLCPiYQBki5S1.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/65/s8/2/t/i/a/B/tiaBw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
