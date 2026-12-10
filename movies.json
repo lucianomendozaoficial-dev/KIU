@@ -21447,5 +21447,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1088,
+    "nombre": "Mickey y las muchas Navidades",
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "descripcion": "Mickey pide un deseo mágico: que todos los días sea Navidad, pero acaba arrepintiéndose cuando su deseo se hace realidad.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-12-10T17:08:16.303Z",
+    "tmdb_id": 1389038,
+    "portada": "https://image.tmdb.org/t/p/original/7RBFZSCy3iPoY7RViJCgOwXxfQD.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/tjOYNmVEO98WoK8SGhUq5aw8qTh.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/ff/s8/2/Q/l/9/l/Ql9lB.haa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=645720576-645733095",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
