@@ -21367,5 +21367,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1085,
+    "nombre": "Una noche en el museo",
+    "generos": [
+      "Fantasía",
+      "Familia",
+      "Comedia"
+    ],
+    "descripcion": "Un guardia de seguridad nocturno recién reclutado en el Museo de Historia Natural descubre que una antigua maldición hace que los animales y las exhibiciones cobren vida y causen estragos.",
+    "año": 2006,
+    "duracion": "",
+    "rating": 6.6,
+    "rating_updated": "2026-12-10T16:59:19.061Z",
+    "tmdb_id": 1593,
+    "portada": "https://image.tmdb.org/t/p/original/2KnxqvCQnpUUQTXlruNeXq8iPeF.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
+    "embed": "https://1a-1791.com/video/fww1/58/s8/2/A/R/n/v/ARnvy.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
