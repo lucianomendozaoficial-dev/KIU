@@ -21068,5 +21068,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1074,
+    "nombre": "Animales fantásticos 2: Los crímenes de Grindelwald",
+    "generos": [
+      "Fantasía",
+      "Aventura"
+    ],
+    "descripcion": "Gellert Grindelwald ha escapado de la prisión y ha comenzado a reunir seguidores para su causa, elevando a los magos por encima de todos los seres no mágicos. El único capaz de detenerlo es el mago que una vez llamó su amigo más cercano, Albus Dumbledore.",
+    "año": 2018,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-12-10T16:43:44.620Z",
+    "tmdb_id": 338952,
+    "portada": "https://image.tmdb.org/t/p/original/p4BabO5lvfXnIsVIBLDpN2wLORz.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/i3rRY0EKYhSpyOLRAQ7iB05zhAp.jpg",
+    "embed": "https://1a-1791.com/video/fwe1/df/s8/2/j/f/Y/f/jfYfw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
