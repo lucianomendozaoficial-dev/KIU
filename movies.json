@@ -20957,5 +20957,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1070,
+    "nombre": "El señor de los anillos: La comunidad del anillo",
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "descripcion": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media. EXTENDIDA",
+    "año": 2001,
+    "duracion": "",
+    "rating": 8.5,
+    "rating_updated": "2026-12-10T16:37:25.759Z",
+    "tmdb_id": 120,
+    "portada": "https://image.tmdb.org/t/p/original/c0JBwQgLm5bmXOg8oy7A65g9yf2.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/f1/s8/2/J/K/h/B/JKhBw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
