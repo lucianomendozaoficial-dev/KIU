@@ -21288,5 +21288,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1082,
+    "nombre": "Interestelar",
+    "generos": [
+      "Aventura",
+      "Drama",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "Cooper y un grupo de exploradores utilizan un agujero de gusano recién descubierto para superar las limitaciones de los viajes espaciales humanos y conquistar las vastas distancias que implica un viaje interestelar.",
+    "año": 2014,
+    "duracion": "",
+    "rating": 8.5,
+    "rating_updated": "2026-12-10T16:55:32.921Z",
+    "tmdb_id": 157336,
+    "portada": "https://image.tmdb.org/t/p/original/oBvINgU5r10WHvG6VSopCOlWtJP.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/K/r/S/_/KrS_t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
