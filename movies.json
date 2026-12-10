@@ -21095,5 +21095,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1075,
+    "nombre": "Animales fantásticos 3: Los secretos de Dumbledore",
+    "generos": [
+      "Fantasía",
+      "Aventura"
+    ],
+    "descripcion": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelward se está moviendo para ganar control del mundo mágico. Incapaz de detenerlo por sí solo, le confía al magizoologista Newt Scamander que lidere un intrépido grupo de magos, brujas y un valiente panadero muggle en una aventura peligrosa donde se encontrarán con nuevas y viejas bestias mientras chocan con los seguidores de Grindelwald.",
+    "año": 2022,
+    "duracion": "",
+    "rating": 6.6,
+    "rating_updated": "2026-12-10T16:45:06.162Z",
+    "tmdb_id": 338953,
+    "portada": "https://image.tmdb.org/t/p/original/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/96/s8/2/1/v/V/f/1vVfw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
