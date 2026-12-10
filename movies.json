@@ -20818,5 +20818,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-09"
+  },
+  {
+    "id": 1065,
+    "nombre": "Mi pobre angelito",
+    "generos": [
+      "Comedia",
+      "Familia"
+    ],
+    "descripcion": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de su vecindario.",
+    "año": 1990,
+    "duracion": "",
+    "rating": 7.5,
+    "rating_updated": "2026-12-10T16:17:40.247Z",
+    "tmdb_id": 771,
+    "portada": "https://image.tmdb.org/t/p/original/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/S/t/F/L/StFLv.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
