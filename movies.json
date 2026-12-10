@@ -21205,5 +21205,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1079,
+    "nombre": "La sustancia",
+    "generos": [
+      "Terror",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "Elisabeth Sparkle, una celebridad en decadencia, decide usar una droga del mercado negro que replica células y crea temporalmente una versión más joven y mejor de ella misma.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 7.1,
+    "rating_updated": "2026-12-10T16:51:19.510Z",
+    "tmdb_id": 933260,
+    "portada": "https://image.tmdb.org/t/p/original/w1PiIqM89r4AM7CiMEP4VLCEFUn.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/D/u/i/8/Dui8t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+18",
+    "calidad": "calidad",
+    "especiales": [
+      "mubi"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
