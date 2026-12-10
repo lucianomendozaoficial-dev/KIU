@@ -20901,5 +20901,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1068,
+    "nombre": "El Hobbit 2: La desolación de Smaug",
+    "generos": [
+      "Fantasía",
+      "Aventura",
+      "Acción"
+    ],
+    "descripcion": "\"El Hobbit: La Desolación de Smaug\" continua la aventura de Bilbo Bolsón en su viaje con el mago Gandalf y trece enanos liderados por Thorin Escudo de Roble en una búsqueda épica para reclamar el reino enano de Erebor. En su camino toparán con multitud de peligros y harán frente al temible dragón Smaug.",
+    "año": 2013,
+    "duracion": "",
+    "rating": 7.6,
+    "rating_updated": "2026-12-10T16:32:40.932Z",
+    "tmdb_id": 57158,
+    "portada": "https://image.tmdb.org/t/p/original/Z10D80V3bqScy73Y7LoCO0xjZ1.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/5ZYxL6k4ZHrEmrFvmY4HZVzerxG.jpg",
+    "embed": "https://1a-1791.com/video/fwe1/95/s8/2/p/r/-/A/pr-Aw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
