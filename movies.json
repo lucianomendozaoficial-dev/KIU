@@ -21150,5 +21150,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1077,
+    "nombre": "Guasón 2: Folie à Deux",
+    "generos": [
+      "Drama",
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "El fracasado comediante Arthur Fleck conoce al amor de su vida, Harley Quinn, mientras está encarcelado en el Hospital Estatal de Arkham. Tras su liberación, los dos se embarcan en una desventura romántica condenada al fracaso.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.4,
+    "rating_updated": "2026-12-10T16:48:24.946Z",
+    "tmdb_id": 889737,
+    "portada": "https://image.tmdb.org/t/p/original/fCQyAQ2K1N1RM5n79ZyCLRSgZuz.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/AVWlQpVhpudyFsSh3OQIieHHYf.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/D/J/K/3/DJK3t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
