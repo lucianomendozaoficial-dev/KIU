@@ -21476,5 +21476,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1089,
+    "nombre": "La Navidad embrujada de Casper",
+    "generos": [
+      "Animación",
+      "Familia",
+      "Fantasía"
+    ],
+    "descripcion": "La Navidades se presentan movidas para Casper y para el trío fantasmal (Fatso, Stinkie, Stretch) cuando se encuentran con Bombazo, maestro de fantasmas. Casper no ha conseguido su cuota de susto en el año, de hecho no ha asustado a nadie, y debe hacerlo al menos una vez antes del día de Navidad si no quiere perder sus licencias para asustar. Para ello, el maestro de fantasmas les envía a Kriss, la ciudad más navideña del mundo, donde Casper hará amistad con Mass, una niña que ha perdido el espíritu de la Navidad. El carácter amistoso de Casper hace difícil la misión y tendrán que acudir a su primo gemelo, Susti, para conseguir asustar al menos a una persona...",
+    "año": 2000,
+    "duracion": "",
+    "rating": 5.4,
+    "rating_updated": "2026-12-10T17:09:51.942Z",
+    "tmdb_id": 5833,
+    "portada": "https://image.tmdb.org/t/p/original/asMbjEJDlRqjQ5otnsLlJfGaW6n.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/l9PIBKLQGxBhnDPD191LLrhbQMz.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fww1/be/s8/2/s/m/9/l/sm9lB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1283560448-1283608920",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
