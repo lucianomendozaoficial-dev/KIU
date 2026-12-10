@@ -21531,5 +21531,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1091,
+    "nombre": "Una Navidad con los pitufos",
+    "generos": [
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
+    ],
+    "descripcion": "En Navidad, Pitufo Gruñón se porta mal con todo el mundo y hacen falta los Fantasmas de las Navidades Pasadas, Presentes y Futuras para enseñarle a apreciar la Navidad.",
+    "año": 2011,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-12-10T17:12:38.117Z",
+    "tmdb_id": 79443,
+    "portada": "https://image.tmdb.org/t/p/original/mXGT32oOHNJobzXhTrXExcqdsep.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/yFm1YSF33dvDDb9qPKwgFSAMPgx.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/1e/s8/2/I/s/9/l/Is9lB.haa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=695251456-695265084",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
