@@ -20985,5 +20985,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1071,
+    "nombre": "El señor de los anillos: Las dos torres",
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "descripcion": "La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legolas y el enano Gimli intentan rescatar a los medianos Merry y Pipin, secuestrados por los ogros de Mordor. Por su parte, Saurón y el traidor Sarumán continúan con sus planes en Mordor, en espera de la guerra contra las razas libres de la Tierra Media.",
+    "año": 2002,
+    "duracion": "",
+    "rating": 8.4,
+    "rating_updated": "2026-12-10T16:39:06.094Z",
+    "tmdb_id": 121,
+    "portada": "https://image.tmdb.org/t/p/original/ygwKCkgNP3ZUe4OntON9pcjAY9C.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+    "embed": "https://1a-1791.com/video/fwe1/10/s8/2/i/u/i/B/iuiBw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
