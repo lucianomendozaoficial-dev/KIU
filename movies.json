@@ -21260,5 +21260,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1081,
+    "nombre": "Forrest Gump",
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "descripcion": "Forrest Gump (Tom Hanks) sufre desde pequeño un cierto retraso mental. A pesar de todo, gracias a su tenacidad y a su buen corazón será protagonista de acontecimientos cruciales de su país durante varias décadas. Mientras pasan por su vida multitud de cosas en su mente siempre está presente la bella Jenny (Robin Wright), su gran amor desde la infancia, que junto a su madre será la persona más importante en su vida.",
+    "año": 1994,
+    "duracion": "",
+    "rating": 8.5,
+    "rating_updated": "2026-12-10T16:54:11.585Z",
+    "tmdb_id": 13,
+    "portada": "https://image.tmdb.org/t/p/original/1u0Ha1Tzuf6rMVJv9rl9tEULEcn.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/u/T/R/_/uTR_t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Paramount"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
