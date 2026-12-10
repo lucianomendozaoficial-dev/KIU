@@ -21041,5 +21041,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1073,
+    "nombre": "Animales fantásticos: Y dónde encontrarlos",
+    "generos": [
+      "Fantasía",
+      "Aventura"
+    ],
+    "descripcion": "“Animales fantásticos y dónde encontrarlos” comienza en 1926 a medida que Newt Scamander acaba de terminar una excursión por todo el mundo para encontrar y documentar una extraordinaria variedad de creaturas mágicas. Al llegar a Nueva York para una breve escala, quizás pudo haber llegado y partido sin incidente... si no fuera por un No-Maj (término estadounidense para Muggle) llamado Jacob, un caso mágico perdido y la escapada de algunas de las bestias fantásticas de Newt, lo que podría significar problemas para los mundos tanto de los magos como de los No-Maj.",
+    "año": 2016,
+    "duracion": "",
+    "rating": 7.3,
+    "rating_updated": "2026-12-10T16:42:07.501Z",
+    "tmdb_id": 259316,
+    "portada": "https://image.tmdb.org/t/p/original/wduJFXlHQTIw1TBf6kTO3bHf2VN.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8Qsr8pvDL3s1jNZQ4HK1d1Xlvnh.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/e4/s8/2/k/G/U/f/kGUfw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
