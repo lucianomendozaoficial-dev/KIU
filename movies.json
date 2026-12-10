@@ -21316,5 +21316,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1083,
+    "nombre": "Amigos Intocables",
+    "generos": [
+      "Drama",
+      "Comedia"
+    ],
+    "descripcion": "Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.",
+    "año": 2011,
+    "duracion": "",
+    "rating": 8.3,
+    "rating_updated": "2026-12-10T16:56:48.693Z",
+    "tmdb_id": 77338,
+    "portada": "https://image.tmdb.org/t/p/original/fvX8t8VhUxz1YkYKCJTxSkDiZDY.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/5/W/r/b/5Wrbu.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
