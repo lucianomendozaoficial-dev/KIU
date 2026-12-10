@@ -21122,5 +21122,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1076,
+    "nombre": "Beetlejuice Beetlejuice",
+    "generos": [
+      "Comedia",
+      "Fantasía",
+      "Terror"
+    ],
+    "descripcion": "Después de una tragedia familiar, tres generaciones de la familia Deetz regresan a su hogar en Winter River. La vida de Lydia, que aún sigue atormentada por Beetlejuice, da un vuelco cuando su hija adolescente, Astrid, abre accidentalmente el portal al más allá.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.9,
+    "rating_updated": "2026-12-10T16:46:50.546Z",
+    "tmdb_id": 917496,
+    "portada": "https://image.tmdb.org/t/p/original/fHLTsVtN8Xq1DwNqu1YiAAtu9tU.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/A1dZ6faTjg0e6HYftBmEKujuXGQ.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/I/T/I/3/ITI3t.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
