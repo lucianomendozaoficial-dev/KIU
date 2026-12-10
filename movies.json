@@ -20845,5 +20845,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1066,
+    "nombre": "Mi pobre angelito 2: Perdido en Nueva York",
+    "generos": [
+      "Comedia",
+      "Familia",
+      "Aventura"
+    ],
+    "descripcion": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+    "año": 1992,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-12-10T16:28:45.595Z",
+    "tmdb_id": 772,
+    "portada": "https://image.tmdb.org/t/p/original/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+    "embed": "https://1a-1791.com/video/s8/2/f/z/F/L/fzFLv.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
