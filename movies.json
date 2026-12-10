@@ -20873,5 +20873,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1067,
+    "nombre": "El Hobbit: Un viaje inesperado",
+    "generos": [
+      "Aventura",
+      "Fantasía",
+      "Acción"
+    ],
+    "descripcion": "Un reacio Hobbit, Bilbo Bolsón, parte hacia la Montaña Solitaria con un animado grupo de enanos para reclamar al dragón Smaug su hogar en la montaña y el oro que contiene.",
+    "año": 2012,
+    "duracion": "",
+    "rating": 7.4,
+    "rating_updated": "2026-12-10T16:30:44.619Z",
+    "tmdb_id": 49051,
+    "portada": "https://image.tmdb.org/t/p/original/lUgI2ywz0bCBZaXAzCYm3jJ49Vb.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+    "embed": "https://1a-1791.com/video/fwe2/39/s8/2/2/p/9/A/2p9Aw.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-10"
   }
 ]
