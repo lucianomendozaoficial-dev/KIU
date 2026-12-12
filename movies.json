@@ -1397,34 +1397,6 @@
     "plan": "basico"
   },
   {
-    "id": 55,
-    "nombre": "Supergirl",
-    "generos": [
-      "Acción",
-      "Aventura",
-      "Ciencia Ficción"
-    ],
-    "descripcion": "Mientras celebra su cumpleaños número 21, Kara Zor-El viaja por la galaxia con su perro Krypto, durante el cual conoce a la joven Ruthye Marye Knoll y emprende una \"búsqueda asesina de venganza\".",
-    "año": 2026,
-    "duracion": "",
-    "rating": 6.6,
-    "rating_updated": "2026-10-25T19:04:26.884Z",
-    "tmdb_id": 1081003,
-    "portada": "https://image.tmdb.org/t/p/original/xhei2GX9L2H1eQlrHeFw44VNLd1.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
-    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/e5/s8/2/8/U/W/A/8UWAA.aaa.mp4",
-    "tipo": "pelicula",
-    "idioma": "Latino",
-    "edad": "+13",
-    "calidad": "interrupcion",
-    "especiales": [
-      "Hbo",
-      "Prime Video"
-    ],
-    "plan": "premium",
-    "etiquetas": []
-  },
-  {
     "id": 56,
     "nombre": "¿Cuánto me amas?",
     "generos": [
