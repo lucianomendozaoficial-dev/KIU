@@ -77,11 +77,11 @@
     "contacto": "",
     "nombreCompleto": "Marisa Sosa",
     "fechaExpiracion": "2026-12-06 19:10",
+    "fechaAlta": "",
     "plan": "premium",
     "debePagar": "$3.000",
     "descripcion": "",
     "renueva": false,
-    "fechaAlta": "",
     "permisos": {
       "peliculas": true,
       "series": true,
