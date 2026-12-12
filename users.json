@@ -77,11 +77,11 @@
     "contacto": "",
     "nombreCompleto": "Marisa Sosa",
     "fechaExpiracion": "2026-12-06 19:10",
-    "fechaAlta": "",
     "plan": "premium",
     "debePagar": "$3.000",
     "descripcion": "",
-    "renueva": true,
+    "renueva": false,
+    "fechaAlta": "",
     "permisos": {
       "peliculas": true,
       "series": true,
@@ -94,20 +94,8 @@
     },
     "slots": [
       {
-        "dispositivo": "dev-mvikb3oo-9hipsgeo",
-        "nombre": "Android · Chrome (sgeo)",
-        "desde": 1792614469056,
-        "token": "kmvps0xvl4wwxgiqg",
         "n": 1,
-        "estado": "ocupado"
-      },
-      {
-        "dispositivo": "dev-mvjkihmh-mk1b9bj8",
-        "nombre": "Android · Chrome (9bj8)",
-        "desde": 1794866128139,
-        "token": "kmwjsy8is5ozmnbo5",
-        "n": 2,
-        "estado": "ocupado"
+        "estado": "vacio"
       }
     ]
   },
