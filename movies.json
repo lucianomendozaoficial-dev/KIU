@@ -47,14 +47,16 @@
     "banner": "https://image.tmdb.org/t/p/original/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
     "embed": "https://rumble.com/hls-vod/78tkvm/playlist.m3u8",
     "tipo": "pelicula",
-    "idioma": "Español (Latino)",
+    "idioma": "Latino",
     "edad": "+7",
-    "camara": false,
+    "calidad": "calidad",
     "especiales": [
       "Marvel",
       "Disney"
     ],
-    "plan": "basico"
+    "plan": "premium",
+    "etiquetas": [],
+    "camara": false
   },
   {
     "id": 3,
