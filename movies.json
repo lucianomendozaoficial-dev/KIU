@@ -1421,7 +1421,8 @@
       "Hbo",
       "Prime Video"
     ],
-    "plan": "basico"
+    "plan": "premium",
+    "etiquetas": []
   },
   {
     "id": 56,
