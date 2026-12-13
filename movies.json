@@ -15309,5 +15309,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-10"
+  },
+  {
+    "id": 1094,
+    "nombre": "Las cinco calaveras",
+    "generos": [
+      "Misterio",
+      "Drama"
+    ],
+    "descripcion": "Alberto y Marina llegan a una iglesia de Lugo donde cinco calaveras vigilan a quienes buscan una prueba de amor. La tradición asegura que los cráneos pertenecieron a unas meigas ejecutadas cuatro siglos atrás y que todavía pueden descubrir lo que esconde cada corazón. El beso de la pareja ante ellas abre un relato que enlaza su relación con la historia de aquellas mujeres y el origen de la leyenda.",
+    "año": 2026,
+    "duracion": "",
+    "rating": 3,
+    "rating_updated": "2026-12-13T22:39:15.905Z",
+    "tmdb_id": 1857055,
+    "portada": "https://image.tmdb.org/t/p/original/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/v983ulb1N7whpdheCLBPDmXkltD.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/f7/s8/2/Q/k/0/l/Qk0lB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1248452096-1248499266",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-13"
   }
 ]
