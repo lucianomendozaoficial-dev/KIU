@@ -2222,5 +2222,63 @@
       }
     ],
     "fechaAgregado": "2026-11-19"
+  },
+  {
+    "id": 34,
+    "nombre": "Las brujas de Mayfair",
+    "generos": [
+      "Drama",
+      "Sci-fi & fantasy"
+    ],
+    "descripcion": "Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.",
+    "año": 2023,
+    "duracion": "N/A",
+    "rating": 7.3,
+    "rating_updated": "2026-12-13T22:54:16.411Z",
+    "tmdb_id": 207863,
+    "portada": "https://image.tmdb.org/t/p/original/iRM12uCbKq5BONNERukJWzZv1pE.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+    "tipo": "serie",
+    "idioma": "Latino",
+    "edad": "+18",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "temporadas": [
+      {
+        "id": "tmxmfy6e62apy",
+        "numero": 1,
+        "capitulos": [
+          {
+            "id": "cmxmfy9bm3fbk",
+            "fechaAgregado": "2026-12-13",
+            "nombre": "C1",
+            "embed": "https://1a-1791.com/video/fww1/7c/s8/2/I/S/T/x/ISTxy.caa.mp4"
+          },
+          {
+            "id": "cmxmfyrwm4m6n",
+            "fechaAgregado": "2026-12-13",
+            "nombre": "C2",
+            "embed": "https://1a-1791.com/video/fww1/df/s8/2/W/z/X/x/WzXxy.caa.mp4"
+          },
+          {
+            "id": "cmxmfz9i953x3",
+            "fechaAgregado": "2026-12-13",
+            "nombre": "C3",
+            "embed": "https://1a-1791.com/video/fww1/36/s8/2/C/C/X/x/CCXxy.caa.mp4"
+          },
+          {
+            "id": "cmxmfzr996uqc",
+            "fechaAgregado": "2026-12-13",
+            "nombre": "C4",
+            "embed": "https://1a-1791.com/video/fww1/59/s8/2/Q/I/X/x/QIXxy.caa.mp4"
+          }
+        ]
+      }
+    ],
+    "fechaAgregado": "2026-12-13"
   }
 ]
