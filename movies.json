@@ -15363,5 +15363,29 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-13"
+  },
+  {
+    "id": 1096,
+    "nombre": "La abadesa",
+    "generos": [
+      "Drama"
+    ],
+    "descripcion": "",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6,
+    "rating_updated": "2026-12-13T22:50:12.673Z",
+    "tmdb_id": 1229991,
+    "portada": "https://image.tmdb.org/t/p/original/zQSAJVLpLSSU9zhmZeWcBr7ydWm.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/gBUjtsGPCGQzS3X8PjopMtpTaOv.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/v/A/8/S/vA8Ss.baa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-13"
   }
 ]
