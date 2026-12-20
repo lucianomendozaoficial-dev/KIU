@@ -15445,5 +15445,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1099,
+    "nombre": "X-Men: Apocalipsis",
+    "generos": [
+      "Ciencia Ficción",
+      "Fantasía",
+      "Acción"
+    ],
+    "descripcion": "En la década de 1980 los X-Men deben derrotar a un antiguo mutante todopoderoso, En Sabah Nur, que pretende prosperar trayendo destrucción al mundo.",
+    "año": 2016,
+    "duracion": "",
+    "rating": 6.5,
+    "rating_updated": "2026-12-20T18:37:58.632Z",
+    "tmdb_id": 246655,
+    "portada": "https://image.tmdb.org/t/p/original/i5ET4lACwrb97sdPzmIThieasOk.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/v/v/4/3/vv43s.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney",
+      "Marvel"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
