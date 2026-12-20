@@ -15531,5 +15531,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1102,
+    "nombre": "El amor no cuesta nada",
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Familia",
+      "Romance"
+    ],
+    "descripcion": "Un chico poco popular en el insituto paga a una cheerleader para que finja ser su novia y así adquirir su deseada popularidad. Remake, versión afroamericana, de la comedia para adolescentes de 1987 \"Can't Buy Me Love\" (No puedes comprar mi amor), protagonizada entonces por Patrick Dempsey.",
+    "año": 2003,
+    "duracion": "",
+    "rating": 7.7,
+    "rating_updated": "2026-12-20T18:43:55.968Z",
+    "tmdb_id": 21542,
+    "portada": "https://image.tmdb.org/t/p/original/3Lr5FSzeTno0Ybg9N8bpdXx6xOU.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/bYk4H2MSvNWckhrYhZNQHe8v90o.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/Y/T/S/-/YTS-s.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
