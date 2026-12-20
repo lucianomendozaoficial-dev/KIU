@@ -15807,5 +15807,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1112,
+    "nombre": "Rápidos y furiosos 9",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Crimen"
+    ],
+    "descripcion": "Domic Toretto lleva una vida tranquila, lejos de todo, con Letty y su hijo, el pequeño Brian. el peligro está siempre al acecho. Esta vez, esta amenaza obligará a Domic Toretto a enfrentarse a los pecados de su pasado para salvar a los que más quiere. Su equipo se reúne de nuevo para detener un plan que conmocionó al mundo, liderado por el mejor piloto y el mayor asesino que han encontrado: Jakob, el hermano abandonado de Domic.",
+    "año": 2021,
+    "duracion": "",
+    "rating": 7,
+    "rating_updated": "2026-12-20T18:53:52.915Z",
+    "tmdb_id": 385128,
+    "portada": "https://image.tmdb.org/t/p/original/aktMX3z3F2zfSFR1nm5CEWlC25o.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/xXHZeb1yhJvnSHPzZDqee0zfMb6.jpg",
+    "embed": "https://rumble.com/hls-vod/787e3i/playlist.m3u8",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
