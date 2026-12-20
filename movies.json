@@ -15667,5 +15667,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1107,
+    "nombre": "Rápidos y furiosos",
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "El fugitivo Dom Toretto (Vin Diesel) y el detective Brian O’Conner (Paul Walker) vuelven a encontrarse en Los Ángeles, pero sus relaciones no mejoran. Sin embargo, obligados a enfrentarse a un enemigo común, no les queda más remedio que unir sus fuerzas si quieren vencerlo. Después del atraco a un convoy, los dos protagonistas averiguan que si quieren vengarse, deberán llegar al límite de sus posibilidades al volante.",
+    "año": 2009,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-12-20T18:48:22.942Z",
+    "tmdb_id": 13804,
+    "portada": "https://image.tmdb.org/t/p/original/bBioDtcG94rhvWnBE45yPUdgExi.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/25HepicRtrzZ3MVCqhfoxGDbHjw.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/L/O/o/c/LOoct.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
