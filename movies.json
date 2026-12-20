@@ -15474,5 +15474,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1100,
+    "nombre": "Al rescate de Fondo de Bikini: La película de Arenita Mejillas",
+    "generos": [
+      "Familia",
+      "Comedia",
+      "Aventura",
+      "Animación"
+    ],
+    "descripcion": "Cuando de pronto sacan a Fondo de Bikini del océano, la ardilla científica Arenita Mejillas y su amigo Bob Esponja emprenden un viaje a Texas para salvar su hogar.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.1,
+    "rating_updated": "2026-12-20T18:38:55.081Z",
+    "tmdb_id": 831815,
+    "portada": "https://image.tmdb.org/t/p/original/1VHcx9WJnxvWs0ykefawnhGU55B.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/gcW8rMiA9OKbetpjAVAAdbGrDd8.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/0/a/K/-/0aK-s.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
