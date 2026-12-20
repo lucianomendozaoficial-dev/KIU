@@ -15723,5 +15723,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1109,
+    "nombre": "Rápidos y furiosos 6",
+    "generos": [
+      "Acción",
+      "Suspenso",
+      "Crimen"
+    ],
+    "descripcion": "Desde que Dom (Vin Diesel) y Brian (Paul Walker) le robaron a un mafioso cien millones de dólares, se encuentran en paradero desconocido; no pueden regresar a casa porque la ley los persigue. Entretanto, Hobbs (Dwayne Johnson) les ha seguido la pista en varios países a una banda de letales conductores mercenarios, cuyo cerebro (Luke Evans) cuenta con la inestimable ayuda de la sexy Letty (Michelle Rodriguez), una vieja novia de Dom, a la que éste daba por muerta. La única forma de detenerlos es enfrentarse a ellos en las calles; así que Hobbs le pide a Dom que reúna a su equipo en Londres.",
+    "año": 2013,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-12-20T18:49:52.204Z",
+    "tmdb_id": 82992,
+    "portada": "https://image.tmdb.org/t/p/original/xR9qP1Yhymsl7XmtZ4N3YSsOzh4.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/u1IfymTvKtftECKJR1vVF0mkvKV.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/9/V/-/e/9V-et.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
