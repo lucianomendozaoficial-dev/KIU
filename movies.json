@@ -15503,5 +15503,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1101,
+    "nombre": "Beau tiene miedo",
+    "generos": [
+      "Comedia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "descripcion": "Beau es un hombre que tendrá que enfrentarse a sus miedos y paranoias al aventurarse en una épica odisea para llegar a casa de su controladora madre.",
+    "año": 2023,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-12-20T18:39:57.643Z",
+    "tmdb_id": 798286,
+    "portada": "https://image.tmdb.org/t/p/original/6bvITjsMqTcPYQDqiLEkL1SJ27p.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/atvEgnjjXN5QvFDThXVz4nyU9yi.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/1/q/4/-/1q4-s.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
