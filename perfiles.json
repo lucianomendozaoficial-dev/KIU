@@ -1,7 +1,7 @@
 {
-  "_nota": "Perfiles, configuración y Mi Lista por usuario. Generado por KIU Play.",
-  "version": 1,
-  "actualizado": "2026-11-29T18:34:16.905Z",
+  "_nota": "Perfiles y su configuración por usuario. Generado por KIU Play.",
+  "version": 2,
+  "actualizado": "2026-12-20T17:08:29.041Z",
   "usuarios": {
     "luciano@kiu.com": {
       "perfiles": [
@@ -13,7 +13,7 @@
           "kids": false,
           "edadMax": null,
           "pin": "2378",
-          "updatedAt": 1795109531964
+          "updatedAt": 1797786507504
         },
         {
           "id": "prof_1792962510217_6t5ltjx",
@@ -23,7 +23,7 @@
           "kids": false,
           "edadMax": null,
           "pin": null,
-          "updatedAt": 1795109531964
+          "updatedAt": 1797786507504
         },
         {
           "id": "prof_160beace-d0b4-4c88-b19d-91cdb3111179",
@@ -33,53 +33,16 @@
           "kids": false,
           "edadMax": null,
           "pin": null,
-          "updatedAt": 1795109531964
+          "updatedAt": 1797786507504
+        },
+        {
+          "id": "prof_6160e4cc-dabf-4e76-abef-314ba3644589",
+          "name": "Luciano",
+          "avatar": "PERFILES/1.png",
+          "createdAt": 1791939653224,
+          "updatedAt": 1797786507504
         }
-      ],
-      "miLista": {
-        "prof_25e576bb-0017-4261-8e8f-cb8ed75d3358": [
-          {
-            "id": 3,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 14,
-            "tipo": "serie"
-          },
-          {
-            "id": 518,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 498,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 404,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 213,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 482,
-            "tipo": "pelicula"
-          }
-        ],
-        "prof_1792962510217_6t5ltjx": [],
-        "prof_160beace-d0b4-4c88-b19d-91cdb3111179": [
-          {
-            "id": 3,
-            "tipo": "pelicula"
-          },
-          {
-            "id": 14,
-            "tipo": "serie"
-          }
-        ],
-        "_noprofile": []
-      }
+      ]
     },
     "kiu qa": {
       "perfiles": [
@@ -90,11 +53,7 @@
           "createdAt": 1795977256904,
           "updatedAt": 1795977256904
         }
-      ],
-      "miLista": {
-        "qa-perfil-1": [],
-        "_noprofile": []
-      }
+      ]
     }
   }
 }
