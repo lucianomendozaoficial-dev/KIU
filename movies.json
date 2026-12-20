@@ -15695,5 +15695,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1108,
+    "nombre": "Rápidos y Furiosos: 5in Control",
+    "generos": [
+      "Acción",
+      "Suspenso",
+      "Crimen"
+    ],
+    "descripcion": "Dominic Toretto y su equipo de corredores callejeros planean un atraco masivo para comprar su libertad mientras están en la mira de un poderoso capo de la droga brasileño y un peligroso agente federal.",
+    "año": 2011,
+    "duracion": "",
+    "rating": 7.2,
+    "rating_updated": "2026-12-20T18:49:11.433Z",
+    "tmdb_id": 51497,
+    "portada": "https://image.tmdb.org/t/p/original/k1OKkkn6dekDTaZqzZK7sVI44eg.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/tQN9JEQ4N4aqej7O6AkQtt0dLpt.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/9/Q/o/c/9Qoct.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
