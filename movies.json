@@ -15639,5 +15639,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1106,
+    "nombre": "Más rápido, más furioso",
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "El expolicía Brian O'Conner es llamado a atrapar a un peligroso criminal y recluta la ayuda de un examigo de la infancia y corredor callejero que tiene la oportunidad de redimirse.",
+    "año": 2003,
+    "duracion": "",
+    "rating": 6.5,
+    "rating_updated": "2026-12-20T18:47:17.419Z",
+    "tmdb_id": 584,
+    "portada": "https://image.tmdb.org/t/p/original/ppqtu5rhtECUZiNnPUXNnfp4gcF.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/90ooE5SbUEO0OVJHewNO7pgySb6.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/S/6/N/b/S6Nbt.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
