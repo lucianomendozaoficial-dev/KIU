@@ -15416,5 +15416,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1098,
+    "nombre": "X-Men 3: La Batalla Final",
+    "generos": [
+      "Aventura",
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "El gobierno humano desarrolla una cura para las mutaciones, y Jean Gray se convierte en un personaje oscuro e incontrolable llamado el Fénix que se alía con Magneto, causando una escalada en una batalla total para los X-Men.",
+    "año": 2006,
+    "duracion": "",
+    "rating": 6.4,
+    "rating_updated": "2026-12-20T18:37:01.183Z",
+    "tmdb_id": 36668,
+    "portada": "https://image.tmdb.org/t/p/original/sXMQnenqZTgbE32Ji8u5RtdX23u.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/f/x/w/3/fxw3s.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney",
+      "Marvel"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
