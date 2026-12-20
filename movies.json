@@ -15583,5 +15583,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1104,
+    "nombre": "Rápido y furioso",
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspenso"
+    ],
+    "descripcion": "El policía de Los Ángeles, Brian O'Conner, debe decidir dónde está realmente su lealtad cuando se enamore del mundo de las carreras callejeras al que ha sido enviado de incógnito para destruir.",
+    "año": 2001,
+    "duracion": "",
+    "rating": 7,
+    "rating_updated": "2026-12-20T18:45:32.517Z",
+    "tmdb_id": 9799,
+    "portada": "https://image.tmdb.org/t/p/original/rjLC4CWLxcGKmCwQeJ6yp2sQDAr.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/jY9ef5nqY4xIIMu3yzW3qamUCoi.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/k/2/z/b/k2zbt.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
