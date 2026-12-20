@@ -15835,5 +15835,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1113,
+    "nombre": "Rápidos y Furiosos: Hobbs y Shaw",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "descripcion": "Desde que Hobbs, agente del Servicio de Seguridad Diplomática de Estados Unidos, y el británico Shaw, proscrito sin ley, se enfrentaron por primera vez, solo han intercambiado bofetadas y malas palabras. Pero cuando las despiadadas acciones de Brixton, un anarquista cibergenéticamente mejorado, amenazan el futuro de la humanidad, ambos se unen para derrotarlo.",
+    "año": 2019,
+    "duracion": "",
+    "rating": 6.8,
+    "rating_updated": "2026-12-20T18:54:43.402Z",
+    "tmdb_id": 384018,
+    "portada": "https://image.tmdb.org/t/p/original/3E8bBvitg3LeaDsSE8fOnJUHU8T.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg",
+    "embed": "https://rumble.com/hls-vod/787dyi/playlist.m3u8",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
