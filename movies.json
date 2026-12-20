@@ -15558,5 +15558,30 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-20"
+  },
+  {
+    "id": 1103,
+    "nombre": "Una casa patas arriba",
+    "generos": [
+      "Familia",
+      "Comedia"
+    ],
+    "descripcion": "Nick y Suzanne, deciden mudarse a los suburbios con el objetivo de ofrecerle una mejor vida a sus hijos. Pero su sueño peligrará con la aparición de un sospechoso hombre de negocios y una casa cayéndose a pedazos.",
+    "año": 2007,
+    "duracion": "",
+    "rating": 5.8,
+    "rating_updated": "2026-12-20T18:44:40.896Z",
+    "tmdb_id": 10172,
+    "portada": "https://image.tmdb.org/t/p/original/56aHU1F7Q4dssH9J8mM5lVkdSP5.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/kRuJtn6xhM7PxtC8YU9s0jdPOJf.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/T/2/I/a/T2Iat.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-20"
   }
 ]
