@@ -2280,45 +2280,5 @@
       }
     ],
     "fechaAgregado": "2026-12-13"
-  },
-  {
-    "id": 35,
-    "nombre": "Harry Potter",
-    "generos": [
-      "Sci-fi & fantasy",
-      "Action & adventure"
-    ],
-    "descripcion": "Harry Potter no tiene nada de especial, al menos eso es lo que siempre dice su tía Petunia. El día que cumple 11 años, una carta de admisión en el Colegio Hogwarts de Magia y Hechicería le abre a Harry un mundo oculto: un mundo de diversión, amistad y magia. Pero esta nueva aventura conlleva un gran riesgo, ya que Harry se ve obligado a enfrentarse a un peligroso enemigo de su pasado.",
-    "año": 2026,
-    "duracion": "N/A",
-    "rating": 7.9,
-    "rating_updated": "2026-12-27T20:04:31.225Z",
-    "tmdb_id": 224377,
-    "portada": "https://image.tmdb.org/t/p/original/zy6sHYOk3o46jZ0h1AVdpHNV9xD.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
-    "tipo": "serie",
-    "idioma": "Latino",
-    "edad": "TP",
-    "calidad": "calidad",
-    "especiales": [
-      "Hbo"
-    ],
-    "plan": "premium",
-    "etiquetas": [],
-    "temporadas": [
-      {
-        "id": "tmy6a1oah19hz",
-        "numero": 1,
-        "capitulos": [
-          {
-            "id": "cmy6a1qzh2xgc",
-            "fechaAgregado": "2026-12-27",
-            "nombre": "C1",
-            "embed": "https://nupload.my/watch/7aITNtudDkRVlr26dVL63jz3mTRn8KGPAgLfNxsRqOy8xA?h="
-          }
-        ]
-      }
-    ],
-    "fechaAgregado": "2026-12-27"
   }
 ]
