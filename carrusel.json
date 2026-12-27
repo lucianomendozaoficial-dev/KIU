@@ -21,6 +21,18 @@
         "plataforma": "Anime",
         "etiqueta": ""
       }
+    },
+    {
+      "id": "peliculas-de-terror",
+      "titulo": "Peliculas de Terror",
+      "items": [],
+      "filtro": {
+        "tipo": "pelicula",
+        "genero": "Terror",
+        "anio": "",
+        "plataforma": "",
+        "etiqueta": ""
+      }
     }
   ]
 }
