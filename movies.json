@@ -15920,5 +15920,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1116,
+    "nombre": "El planeta de los simios: Nuevo reino",
+    "generos": [
+      "Ciencia Ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "descripcion": "300 años después del reinado de César, un nuevo líder tiránico construye su imperio esclavizando a otros clanes de primates, un joven simio llamado Noa emprende un viaje desgarrador que lo hará cuestionar todo lo que sabía sobre el pasado y tomar decisiones que definirán el futuro tanto de simios como humanos.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 7,
+    "rating_updated": "2026-12-29T23:59:23.478Z",
+    "tmdb_id": 653346,
+    "portada": "https://image.tmdb.org/t/p/original/1sT7rtnAWflnfL1qKDytyzuL1lk.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/fqv8v6AycXKsivp1T5yKtLbGXce.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/9/M/A/S/9MASs.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
