@@ -16173,5 +16173,31 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1125,
+    "nombre": "Aprender a soltar",
+    "generos": [
+      "Drama"
+    ],
+    "descripcion": "Antes del divorcio, Stella hace un último intento por mantener unida a la familia llevándose a todos de viaje a la competencia de pole dance de su hija adolescente.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 7.9,
+    "rating_updated": "2026-12-30T00:09:45.611Z",
+    "tmdb_id": 1214484,
+    "portada": "https://image.tmdb.org/t/p/original/wKxpBxdrLqXlYKTemPuYL0Y30dV.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/lk2V8WFnAoXa44q8vqVeYyK6WJK.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/x/D/6/w/xD6wu.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+16",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
