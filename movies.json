@@ -16059,5 +16059,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1121,
+    "nombre": "La conquista del planeta de los simios",
+    "generos": [
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "En un mundo futurista que ha abrazado la esclavitud de los simios, César, el hijo de los difuntos simios Cornelius y Zira, sale a la superficie después de casi veinte años de esconderse de las autoridades, y se prepara para una revuelta de esclavos contra la humanidad.",
+    "año": 1972,
+    "duracion": "",
+    "rating": 6.2,
+    "rating_updated": "2026-12-30T00:04:43.980Z",
+    "tmdb_id": 1688,
+    "portada": "https://image.tmdb.org/t/p/original/eN1vmB0k4AnCcZIoS7bV7Mbl88u.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3yazPBvuE1u07ljHFTPRaK2AHOt.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/49/s8/2/4/F/k/9/4Fk9v.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
