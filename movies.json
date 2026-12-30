@@ -15975,5 +15975,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1118,
+    "nombre": "Bajo el planeta de los simios",
+    "generos": [
+      "Aventura",
+      "Ciencia Ficción",
+      "Misterio"
+    ],
+    "descripcion": "El único sobreviviente de una misión de rescate interplanetario busca al único sobreviviente de la expedición anterior. Descubre un planeta gobernado por simios y una ciudad subterránea dirigida por humanos telepáticos.",
+    "año": 1970,
+    "duracion": "",
+    "rating": 6.1,
+    "rating_updated": "2026-12-30T00:01:23.937Z",
+    "tmdb_id": 1685,
+    "portada": "https://image.tmdb.org/t/p/original/AlzjGaUieruNA2gTBNkMtwIZioy.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/gxz2lWaekGbVu8ODCi2qeZyBX1g.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/6e/s8/2/O/n/i/9/Oni9v.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
