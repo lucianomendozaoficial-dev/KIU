@@ -16032,5 +16032,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1120,
+    "nombre": "La batalla por el planeta de los simios",
+    "generos": [
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "Diez años después de una serie mundial de revoluciones de simios y una brutal guerra nuclear entre humanos, César debe proteger a los sobrevivientes de ambas especies de un insidioso culto humano y de una facción de simios militantes por igual.",
+    "año": 1973,
+    "duracion": "",
+    "rating": 5.7,
+    "rating_updated": "2026-12-30T00:03:36.080Z",
+    "tmdb_id": 1705,
+    "portada": "https://image.tmdb.org/t/p/original/f2nAuuytIGbCdFCt4DOV8DwCYR1.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3ap6vhJN7q87mziDP6EltPGQ0hW.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/3a/s8/2/_/s/k/9/_sk9v.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
