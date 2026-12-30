@@ -15948,5 +15948,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1117,
+    "nombre": "Escape del planeta de los simios",
+    "generos": [
+      "Acción",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "El mundo está conmocionado por la aparición de tres chimpancés parlantes que llegaron misteriosamente en una nave espacial estadounidense. Se convierten en el brindis de la sociedad, pero un hombre cree que son una amenaza para la raza humana.",
+    "año": 1971,
+    "duracion": "",
+    "rating": 6.4,
+    "rating_updated": "2026-12-30T00:00:25.924Z",
+    "tmdb_id": 1687,
+    "portada": "https://image.tmdb.org/t/p/original/uemtl40JlPbk72kbvblmjZQUXCl.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/7GVWNxz7fN0yK61NGSPjBWZPt1J.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe1/1f/s8/2/E/i/i/9/Eii9v.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "TP",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
