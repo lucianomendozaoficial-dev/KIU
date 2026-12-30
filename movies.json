@@ -16086,5 +16086,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1122,
+    "nombre": "Venom: El último baile",
+    "generos": [
+      "Ciencia Ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "descripcion": "Eddie y Venom están huyendo. Perseguidos por sus dos mundos, el dúo se ve obligado a tomar una decisión devastadora que bajará el telón en un último baile entre Venom y Eddie.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 6.7,
+    "rating_updated": "2026-12-30T00:06:05.065Z",
+    "tmdb_id": 912649,
+    "portada": "https://image.tmdb.org/t/p/original/deCHAeP0QeW2v08I5Cz0jKcNmJ7.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3V4kLQg0kSqPLctI5ziYWabAZYF.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/R/e/6/e/Re6eu.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney",
+      "Marvel"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
