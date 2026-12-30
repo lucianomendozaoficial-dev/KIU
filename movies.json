@@ -16146,5 +16146,32 @@
       "Anime"
     ],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1124,
+    "nombre": "Un muñeco de nieve para derretirse",
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "descripcion": "Una joven viuda y su bufanda mágica hacen que un apuesto muñeco de nieve cobre vida. ¿Podrá redescubrir el amor, la risa y la alegría de la Navidad antes de que él se derrita?",
+    "año": 2024,
+    "duracion": "",
+    "rating": 5.9,
+    "rating_updated": "2026-12-30T00:08:49.354Z",
+    "tmdb_id": 1290287,
+    "portada": "https://image.tmdb.org/t/p/original/lRkPjcHcdvkXNQsz2KrgbEzk12Q.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6neVLKBU4DaWAwpWFhfCpV6yuqN.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/n/P/v/H/nPvHu.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+7",
+    "calidad": "calidad",
+    "especiales": [
+      "Netflix"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
