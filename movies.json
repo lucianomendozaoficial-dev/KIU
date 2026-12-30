@@ -16003,5 +16003,34 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1119,
+    "nombre": "El planeta de los simios: (R)evolución",
+    "generos": [
+      "Suspenso",
+      "Acción",
+      "Drama",
+      "Ciencia Ficción"
+    ],
+    "descripcion": "Will Rodman es un joven científico que está investigando con monos para obtener un tratamiento contra el alzheimer, una enfermedad que afecta a su padre. Uno de esos primates, al que llaman César, experimenta una evolución en su inteligencia tan notable que el protagonista decide llevárselo a su casa para protegerlo. Le ayudará una bella primatóloga llamada Caroline.",
+    "año": 2011,
+    "duracion": "",
+    "rating": 7.4,
+    "rating_updated": "2026-12-30T00:02:40.681Z",
+    "tmdb_id": 61791,
+    "portada": "https://image.tmdb.org/t/p/original/uQsVXnHCKOzhWZUqNX0nAvMGhx7.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/6cCF0KMUO2QmrVsQFujkQduREXX.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/fwe2/6f/s8/2/Q/Q/k/9/QQk9v.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
