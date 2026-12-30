@@ -16199,5 +16199,32 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1126,
+    "nombre": "El Tiempo Que Tenemos",
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "descripcion": "Una historia de amor eterna protagonizada por los nominados al Premio de la Academia© Florence Pugh y Andrew Garfield.",
+    "año": 2024,
+    "duracion": "",
+    "rating": 7.2,
+    "rating_updated": "2026-12-30T00:10:48.418Z",
+    "tmdb_id": 1100099,
+    "portada": "https://image.tmdb.org/t/p/original/sKIoleUo0rav5rwJ9erG4faCpev.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/4t8IXJF4umwCfbdpeKLvlN3zkKp.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/J/1/F/2/J1F2v.aaa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Prime Video"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-29"
   }
 ]
