@@ -70,6 +70,18 @@
         "token": "kmy6a3j6o3ea2h9qd",
         "n": 6,
         "estado": "ocupado"
+      },
+      {
+        "n": 7,
+        "estado": "vacio"
+      },
+      {
+        "n": 8,
+        "estado": "vacio"
+      },
+      {
+        "n": 9,
+        "estado": "vacio"
       }
     ]
   },
