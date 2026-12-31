@@ -16226,5 +16226,33 @@
     "plan": "premium",
     "etiquetas": [],
     "fechaAgregado": "2026-12-29"
+  },
+  {
+    "id": 1127,
+    "nombre": "Los Simpson: La película",
+    "generos": [
+      "Animación",
+      "Comedia",
+      "Familia"
+    ],
+    "descripcion": "Después de que Homer contamina accidentalmente el suministro de agua de la ciudad, la EPA (Agencia de Protección Ambiental) encierra Springfield en una gigantesca cúpula y declara a los Simpson fugitivos.",
+    "año": 2007,
+    "duracion": "",
+    "rating": 7,
+    "rating_updated": "2026-12-31T20:14:30.813Z",
+    "tmdb_id": 35,
+    "portada": "https://image.tmdb.org/t/p/original/d9wHkwF9ttnNKuOoEIStve32jEk.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg",
+    "embed": "https://hugh.cdn.rumble.cloud/video/s8/2/m/q/4/6/mq46s.caa.mp4",
+    "tipo": "pelicula",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "fechaAgregado": "2026-12-31"
   }
 ]
