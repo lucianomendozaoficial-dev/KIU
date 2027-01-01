@@ -1,7 +1,7 @@
 {
   "_nota": "Banner de la portada de KIU Play. Editado desde el panel.",
   "version": 1,
-  "actualizado": "2027-01-01T03:29:12.087Z",
+  "actualizado": "2027-01-01T03:29:18.342Z",
   "items": [
     {
       "tipo": "pelicula",
@@ -9,6 +9,13 @@
       "etiqueta": "CAM",
       "temporada": null,
       "capitulo": null
+    },
+    {
+      "tipo": "serie",
+      "id": 35,
+      "etiqueta": "Nuevo capítulo",
+      "temporada": null,
+      "capitulo": 3
     },
     {
       "tipo": "pelicula",
@@ -39,13 +46,6 @@
       "etiqueta": "Estreno",
       "temporada": null,
       "capitulo": null
-    },
-    {
-      "tipo": "serie",
-      "id": 35,
-      "etiqueta": "Nuevo capítulo",
-      "temporada": null,
-      "capitulo": 3
     }
   ]
 }
