@@ -2280,5 +2280,66 @@
       }
     ],
     "fechaAgregado": "2026-12-13"
+  },
+  {
+    "id": 35,
+    "nombre": "Moon Knight",
+    "generos": [
+      "Sci-fi & fantasy",
+      "Misterio",
+      "Action & adventure"
+    ],
+    "descripcion": "Steven Grant parecía llevar una vida sin sobresaltos hasta que la realidad empezó a desmoronarse a sus pies, rodeado de pesadillas de otra vida: la del mercenario Marc Spector. Además de múltiples personalidades, ahora tiene enemigos brutales que lo persiguen, y un misterio mortal que resolver con los dioses del antiguo Egipto.",
+    "año": 2022,
+    "duracion": "N/A",
+    "rating": 7.6,
+    "rating_updated": "2027-01-01T03:24:41.682Z",
+    "tmdb_id": 92749,
+    "portada": "https://image.tmdb.org/t/p/original/5AHnvXfW0mtsm047OP54n4pnV0R.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/1uegR4uAxRxiMyX4nQnpzbXhrTw.jpg",
+    "tipo": "serie",
+    "idioma": "Latino",
+    "edad": "+13",
+    "calidad": "calidad",
+    "especiales": [
+      "Disney",
+      "Marvel"
+    ],
+    "plan": "premium",
+    "etiquetas": [],
+    "temporadas": [
+      {
+        "id": "tmycfj7ji13xs",
+        "numero": 1,
+        "capitulos": [
+          {
+            "id": "cmycfjaee209l",
+            "fechaAgregado": "2027-01-01",
+            "nombre": "C1",
+            "embed": "https://1a-1791.com/video/fwe1/47/s8/2/l/Y/-/Y/lY-Yx.caa.mp4"
+          },
+          {
+            "id": "cmycfkrzd3vi5",
+            "fechaAgregado": "2027-01-01",
+            "nombre": "C2",
+            "embed": "https://1a-1791.com/video/fwe2/02/s8/2/K/C/b/Z/KCbZx.caa.mp4"
+          },
+          {
+            "id": "cmycflazs4tmp",
+            "fechaAgregado": "2027-01-01",
+            "nombre": "C3",
+            "embed": "https://1a-1791.com/video/fwe1/d3/s8/2/X/r/c/Z/XrcZx.caa.mp4"
+          },
+          {
+            "id": "cmycfmt9n5yh7",
+            "fechaAgregado": "2027-01-01",
+            "nombre": "C4",
+            "embed": "https://1a-1791.com/video/fwe1/95/s8/2/-/G/e/Z/-GeZx.caa.mp4",
+            "disponibleDesde": "2027-01-02T10:00"
+          }
+        ]
+      }
+    ],
+    "fechaAgregado": "2027-01-01"
   }
 ]
