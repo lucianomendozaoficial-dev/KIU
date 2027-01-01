@@ -1,7 +1,7 @@
 {
   "_nota": "Banner de la portada de KIU Play. Editado desde el panel.",
   "version": 1,
-  "actualizado": "2027-01-01T01:34:40.839Z",
+  "actualizado": "2027-01-01T01:35:40.142Z",
   "items": [
     {
       "tipo": "pelicula",
@@ -14,6 +14,13 @@
       "tipo": "pelicula",
       "id": 1095,
       "etiqueta": "Estreno",
+      "temporada": null,
+      "capitulo": null
+    },
+    {
+      "tipo": "serie",
+      "id": 3,
+      "etiqueta": "",
       "temporada": null,
       "capitulo": null
     }
